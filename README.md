@@ -1,5 +1,9 @@
 # Stampa Etichette Zebra
 
+![Licenza MIT](https://img.shields.io/badge/licenza-MIT-blue.svg)
+![Python 3](https://img.shields.io/badge/python-3-blue.svg)
+![Piattaforme](https://img.shields.io/badge/piattaforme-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)
+
 Script Python per stampare etichette su stampanti termiche Zebra (es. GK420t, 203 dpi) inviando comandi ZPL direttamente alla stampante. Supporta testo (fino a 4 righe, centrato automaticamente), codice a barre Code 128, QR code e stampa in serie da file CSV.
 
 ## Requisiti
@@ -73,3 +77,7 @@ MARGINE_MM = 2
 - Il testo viene centrato automaticamente sia in orizzontale che in altezza, con la prima riga più grande delle altre (titolo).
 - La modalità guidata (`input()`) supporta la correzione con le frecce sinistra/destra grazie a `readline` (nativo su macOS/Linux, `pyreadline3` su Windows).
 - Usare `--prova` prima di stampare per verificare il risultato senza sprecare etichette.
+
+## Licenza
+
+Distribuito con licenza [MIT](LICENSE).
